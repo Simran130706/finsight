@@ -1,0 +1,9 @@
+transaction_id,customer_id,account_id,transaction_amount,transaction_time,location_id,transaction_type,country,region,city
+TX-1001,CUST-A1,ACC-101,150.50,2023-10-01T10:15:00Z,LOC-1,Transfer,USA,North America,New York
+TX-1002,CUST-B2,ACC-102,12500.00,2023-10-01T11:20:00Z,LOC-2,Wire,USA,North America,Los Angeles
+TX-1003,CUST-C3,ACC-103,45.00,2023-10-01T12:05:00Z,LOC-3,Purchase,UK,Europe,London
+TX-1004,CUST-A1,ACC-101,890.00,2023-10-02T09:10:00Z,LOC-4,Transfer,USA,North America,Chicago
+TX-1005,CUST-D4,ACC-104,45000.00,2023-10-02T14:30:00Z,LOC-5,Wire,Singapore,Asia,Singapore
+TX-1006,CUST-B2,ACC-102,12.50,2023-10-03T08:45:00Z,LOC-2,Purchase,USA,North America,Los Angeles
+TX-1007,CUST-E5,ACC-105,250.00,2023-10-03T16:20:00Z,LOC-6,Transfer,Canada,North America,Toronto
+TX-1008,CUST-C3,ACC-103,1500.00,2023-10-04T10:00:00Z,LOC-7,Purchase,France,Europe,Paris
